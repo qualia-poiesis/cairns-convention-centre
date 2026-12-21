@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/cairns-convention-centre-pbr.10d"
   gtop_q42: "dist/cairns-convention-centre-gtop.q42"
   lore_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:203fb409e82478eb0773b89475e1bece07ef0dc1beb0bf2cee453a05a253a12a"
+  pre_upgrade_sha256: "203fb409e82478eb0773b89475e1bece07ef0dc1beb0bf2cee453a05a253a12a"
