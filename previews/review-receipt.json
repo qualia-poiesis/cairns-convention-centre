@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 210944,
-    "path": "\\\\?\\C:\\github\\poiesis\\cairns-convention-centre\\dist\\cairns-convention-centre.10d",
+    "path": "\\/?/<workspace>/poiesis/cairns-convention-centre/dist/cairns-convention-centre.10d",
     "sha256": "5a5fe22280d3af53cc8e5ef49adb76a9b126ed647c50c0c16e290674a2c50647"
   },
   "textures": {
