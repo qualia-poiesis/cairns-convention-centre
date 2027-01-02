@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      48.279998779296875,
-      183.75
+      187.40870666503906,
+      48.94587326049805,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.3488749861717224,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 736.5330810546875,
+    "camera_distance": 751.2055053710938,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      24.139999389648438,
+      24.298500061035156,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 736.5330810546875,
+    "requested_camera_distance": 751.2055053710938,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 12432,
-    "vertex_count": 6340,
+    "triangle_count": 57408,
+    "vertex_count": 28828,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 210944,
-    "path": "\\/?/<workspace>/poiesis/cairns-convention-centre/dist/cairns-convention-centre.10d",
-    "sha256": "5a5fe22280d3af53cc8e5ef49adb76a9b126ed647c50c0c16e290674a2c50647"
+    "bytes": 802560,
+    "path": "\\\\?\\C:\\github\\poiesis\\cairns-convention-centre\\dist\\cairns-convention-centre.10d",
+    "sha256": "bb6d2d5a85cdba7c7883c8e8e71f39bd55f0d80fd2e0359994b89368f208f0bd"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/cairns-convention-centre.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\cairns-convention-centre\\dist\\cairns-convention-centre.hmc",
+    "hmc_sha256": "beff17f65b7d397d7bb56aab3fda30c236925561aeb552243b328f3b0409248a",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 177103,
-      "camera_distance_applied": 736.5330810546875,
-      "camera_distance_requested": 736.5330810546875,
+      "bytes": 679220,
+      "camera_distance_applied": 751.2055053710938,
+      "camera_distance_requested": 751.2055053710938,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        24.139999389648438,
+        24.298500061035156,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "9fe6d6ae8dbf705cb2110e46256ed6e7fa7245bb18d9c3dd779cc18db9454bbc",
-      "width": 2048
+      "height": 768,
+      "sha256": "82da20b51722f4fc81702083574724937534468f22c6890f5208ef95ffb02133",
+      "width": 768
     },
     {
-      "bytes": 139949,
-      "camera_distance_applied": 736.5330810546875,
-      "camera_distance_requested": 736.5330810546875,
+      "bytes": 672915,
+      "camera_distance_applied": 751.2055053710938,
+      "camera_distance_requested": 751.2055053710938,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        24.139999389648438,
+        24.298500061035156,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "ec7c975fd5e32f029f1735f57f65077ff383a6dccfefce81324ac242f9f78755",
-      "width": 2048
+      "height": 768,
+      "sha256": "0e22680715e4759915714f2ea83e411856064e927fe1acce162489778d141449",
+      "width": 768
     },
     {
-      "bytes": 141336,
-      "camera_distance_applied": 736.5330810546875,
-      "camera_distance_requested": 736.5330810546875,
+      "bytes": 673123,
+      "camera_distance_applied": 751.2055053710938,
+      "camera_distance_requested": 751.2055053710938,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        24.139999389648438,
+        24.298500061035156,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "8087ba5fb7502fab0cc9525e620be88b136453f821298847d60e758aaf883cd3",
-      "width": 2048
+      "height": 768,
+      "sha256": "ea8e35b4ad76cf10bf0ed4a3a0d79a295446f21138a06e9727ae4c1d17f2a7f8",
+      "width": 768
     }
   ]
 }
