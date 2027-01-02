@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 802560,
-    "path": "\\\\?\\C:\\github\\poiesis\\cairns-convention-centre\\dist\\cairns-convention-centre.10d",
+    "path": "cairns-convention-centre/dist/cairns-convention-centre.10d",
     "sha256": "bb6d2d5a85cdba7c7883c8e8e71f39bd55f0d80fd2e0359994b89368f208f0bd"
   },
   "textures": {
     "asset_key": "outputs/cairns-convention-centre.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\cairns-convention-centre\\dist\\cairns-convention-centre.hmc",
+    "hmc_path": "cairns-convention-centre/dist/cairns-convention-centre.hmc",
     "hmc_sha256": "beff17f65b7d397d7bb56aab3fda30c236925561aeb552243b328f3b0409248a",
     "requested": 0,
     "resident": 0
